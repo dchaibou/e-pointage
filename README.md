@@ -83,7 +83,7 @@ L'authentification est gérée en interne par **Spring Security**. Par défaut, 
 .
 ├── .env                      # Fichier des variables d'environnement
 ├── src/main/java/...         # Code source Java
+├── src/main/jte/             # Templates JTE
 ├── src/main/resources/       # Fichiers de configuration
-│   └── jte/                  # Templates JTE
 └── build.gradle              # Fichier de build Gradle
 ```
